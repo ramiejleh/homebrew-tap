@@ -1,6 +1,6 @@
 cask "nearside" do
-  version "0.3.5"
-  sha256 "931bfdbe10c41ebadad580d098734562f1f0d6ec73c8e08d079614b94a51a9ab"
+  version "0.3.6"
+  sha256 "8656ba5cf0d56a478314d5ec9873fc726ba0b998cbac2db64adc5577e2f5f1c5"
 
   url "https://github.com/ramiejleh/Nearside/releases/download/v#{version}/Nearside-#{version}.zip"
   name "Nearside"
